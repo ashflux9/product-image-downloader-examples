@@ -1,0 +1,6 @@
+SKU,Name,Image 1,Image 2
+MUG-01,Coffee mug,https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.0/skimage/data/coffee.png,https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.0/skimage/data/chelsea.png
+MUG-02,Travel mug,https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.0/skimage/data/coffee.png,
+CAT-01,Cat poster,https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.0/skimage/data/chelsea.png,https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.0/skimage/data/no-such-photo.png
+SUIT-01,Space suit,https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.0/skimage/data/astronaut.png,
+HAT-01,Sun hat,,
