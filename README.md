@@ -14,7 +14,7 @@ There are no packages to install.
 
 ## Try it
 
-1. Make a free [Apify account](https://console.apify.com/sign-up) and copy your API token from **Settings**, **API & Integrations**.
+1. Make a free [Apify account](https://console.apify.com/sign-up) and create an API token under **Settings**, **API & Integrations**. It is shown only once, so copy it.
 2. Run the Python example with the sample list in this repository:
 
 ```bash
